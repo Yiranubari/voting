@@ -3,7 +3,7 @@ use anchor_lang::prelude::*;
 declare_id!("E17Xfa96dsPs8PHphTs78KyQvkqQxHKvc5yUn8SwdFbi");
 
 #[program]
-pub mod basic {
+pub mod voting {
     use super::*;
 
     pub fn initialize_poll(ctx: Context<InitializePoll>,
